@@ -1,0 +1,42 @@
+h1 {
+    text-align: center;
+    color:white;
+    font-style: oblique;
+    margin-top: 40px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+body {
+    background-color: rgb(25, 125, 187);
+}
+.container {
+    width: 350px;
+    background-color: rgba(230, 235, 241, 0.671);
+    border-radius: 5px;
+    padding: 20px;
+    margin: 0 auto;
+    border: 1px solid white;
+    align-items: center;
+    font-style: italic;
+    color: white;
+    text-align: center;
+    margin-top: 90px;
+}
+.pc {
+    padding: 8px;
+    width: 340px;
+    align-items: center;
+}
+#btn {
+    padding: 15px;
+    width: 358px;
+    font-size: 15px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-style:oblique;
+}
+
+#btn:hover {
+    width: 360px;
+    background-color:darkgray;
+    font-size: 17px;
+    color: white;
+}
